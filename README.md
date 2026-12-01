@@ -35,6 +35,10 @@ Use the [app-rescue diagnostic and project brief](docs/app-rescue-diagnostic.md)
 
 For connected operations, use the [workflow automation pilot brief](docs/workflow-automation-pilot.md). It helps define one intake, routing or handoff workflow, including duplicate protection, exceptions, human approvals and testable outcomes.
 
+## Reproducible engineering example
+
+[Replay-safe lead routing reference](examples/lead-routing/README.md) includes an original Python demo with 16 passing unit tests covering replay, tenant separation and human-review fallbacks. This is synthetic single-process reference code, **not** a deployed customer integration or production security validation.
+
 ## Browse documented public work
 
 [LEGENYX project index](https://legenyx.com/Projects) lists public project records and distinguishes work described as live, delivered, or in development. These are editorial project summaries, not independent verification of uptime, security controls, App Store acceptance, or a client testimonial. For current operating status or a reference, ask about a specific project during discovery.
