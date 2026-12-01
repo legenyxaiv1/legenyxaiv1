@@ -25,6 +25,14 @@ Describe the work people need to complete, the systems involved, and the decisio
 
 Our [AI agent planning checklist](docs/ai-agent-planning-checklist.md) helps teams define those requirements before building. It covers tool access, data boundaries, approvals, evaluation, and operational recovery.
 
+## Choose a focused starting point
+
+- **Application diagnostic:** investigate one blocked user journey and define the evidence, limits, and next repair scope.
+- **App rescue:** implement an agreed repair, record the checks performed, and hand over the result and remaining limitations.
+- **Workflow automation pilot:** start with one process, explicit exception handling, and human review where needed.
+
+Use the [app-rescue diagnostic and project brief](docs/app-rescue-diagnostic.md) to describe the problem before discussing implementation. The guide is an original planning resource, not a completed client case study or a platform certification. Scope, price, timing, and access are agreed separately.
+
 ## Explore the engineering
 
 - [Capabilities](https://legenyx.com/Capabilities)
