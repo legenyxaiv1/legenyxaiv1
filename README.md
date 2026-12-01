@@ -1,0 +1,35 @@
+# LEGENYX
+
+**AI agents, secure software, workflow automation, and production infrastructure.**
+
+LEGENYX LLC is a Maryland-based systems engineering and software company, founded in 2024. We build applications, agents, integrations, and the infrastructure that supports them, with remote delivery available internationally.
+
+[Explore LEGENYX](https://legenyx.com/?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Discuss a project](https://legenyx.com/Contact?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Company LinkedIn](https://www.linkedin.com/company/legenyx/)
+
+## What we build
+
+| Capability | Typical work |
+| --- | --- |
+| AI agents and automation | Tool use, document processing, approval flows, task state, and workflow coordination |
+| Custom software | Web applications, internal tools, portals, dashboards, backend APIs, and data models |
+| Connected business systems | Integrations across operational software, databases, documents, and communications |
+| Private model infrastructure | Local, private, hybrid, and cloud model serving, routing, runtime controls, and fallback |
+| Governance and security | Scoped access, evaluation, human approval, observability, and recovery planning |
+| Production operations | Deployment, hosting, monitoring, maintenance, and continued engineering |
+
+LEGENYX calls its systems approach **Superior Intelligence (SI)**: models, agents, memory, tools, data, verification, and human control designed to operate together inside production software.
+
+## Start with a workflow
+
+Describe the work people need to complete, the systems involved, and the decisions that require approval. That gives architecture and implementation a concrete starting point.
+
+Our [AI agent planning checklist](docs/ai-agent-planning-checklist.md) helps teams define those requirements before building. It covers tool access, data boundaries, approvals, evaluation, and operational recovery.
+
+## Explore the engineering
+
+- [Capabilities](https://legenyx.com/Capabilities)
+- [SI architecture](https://legenyx.com/SIArchitecture)
+- [Trust Center](https://legenyx.com/Trust)
+- [Security approach](https://legenyx.com/security)
+
+For new work, [contact LEGENYX](https://legenyx.com/Contact?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) with the workflow, current tools, and desired outcome. Please keep credentials and confidential records out of public issues.
