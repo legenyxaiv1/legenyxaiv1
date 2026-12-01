@@ -4,7 +4,7 @@
 
 LEGENYX LLC is a Maryland-based systems engineering and software company, founded in 2024. We build applications, agents, integrations, and the infrastructure that supports them, with remote delivery available internationally.
 
-[Explore LEGENYX](https://legenyx.com/?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Discuss a project](https://legenyx.com/Contact?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Company LinkedIn](https://www.linkedin.com/company/legenyx/)
+[Explore LEGENYX](https://legenyx.com/?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Discuss a project](https://legenyx.com/Intake?source=github_profile) · [Company LinkedIn](https://www.linkedin.com/company/legenyx/)
 
 ## What we build
 
@@ -33,6 +33,8 @@ Our [AI agent planning checklist](docs/ai-agent-planning-checklist.md) helps tea
 
 Use the [app-rescue diagnostic and project brief](docs/app-rescue-diagnostic.md) to describe the problem before discussing implementation. The guide is an original planning resource, not a completed client case study or a platform certification. Scope, price, timing, and access are agreed separately.
 
+For connected operations, use the [workflow automation pilot brief](docs/workflow-automation-pilot.md). It helps define one intake, routing or handoff workflow, including duplicate protection, exceptions, human approvals and testable outcomes.
+
 ## Explore the engineering
 
 - [Capabilities](https://legenyx.com/Capabilities)
@@ -40,4 +42,4 @@ Use the [app-rescue diagnostic and project brief](docs/app-rescue-diagnostic.md)
 - [Trust Center](https://legenyx.com/Trust)
 - [Security approach](https://legenyx.com/security)
 
-For new work, [contact LEGENYX](https://legenyx.com/Contact?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) with the workflow, current tools, and desired outcome. Please keep credentials and confidential records out of public issues.
+For new work, [contact LEGENYX](https://legenyx.com/Intake?source=github_profile) with the workflow, current tools, and desired outcome. Please keep credentials and confidential records out of public issues.
