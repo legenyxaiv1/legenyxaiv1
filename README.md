@@ -4,7 +4,7 @@
 
 LEGENYX LLC is a Maryland-based systems engineering and software company, founded in 2024. We build applications, agents, integrations, and the infrastructure that supports them, with remote delivery available internationally.
 
-[Explore LEGENYX](https://legenyx.com/?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Discuss a project](https://legenyx.com/Intake?source=github_profile) · [Company LinkedIn](https://www.linkedin.com/company/legenyx/)
+[Explore LEGENYX](https://legenyx.com/?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Discuss a project](https://legenyx.com/Intake?source=github_profile&utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Company LinkedIn](https://www.linkedin.com/company/legenyx/)
 
 ## What we build
 
@@ -60,7 +60,7 @@ The Base44 workspace for LEGENYX's **Phillip K** profile reports these LEGENYX-o
 | [SaaS ROI Planner](https://legenyx-saa-s-roi-planner-d1f41251.base44.app) | Browser-side planning calculations for subscription businesses |
 | [EzSign Workflow Starter](https://ez-sign.base44.app) | An illustrative starting point for document and e-signature workflow requirements |
 
-These are **published demonstrations**, not evidence of a delivered customer deployment, legal e-signature compliance, a commissioned audit or a platform certification. Their publishing state was checked from the owning Base44 account; independent signed-out browser access, interactive end-to-end tests, and uptime have **not** been established for this list. For a live demonstration or a scoped integration assessment, [start a LEGENYX enquiry](https://legenyx.com/Intake?source=github_base44_demos).
+These are **published demonstrations**, not evidence of a delivered customer deployment, legal e-signature compliance, a commissioned audit or a platform certification. Their publishing state was checked from the owning Base44 account; independent signed-out browser access, interactive end-to-end tests, and uptime have **not** been established for this list. For a live demonstration or a scoped integration assessment, [start a LEGENYX enquiry](https://legenyx.com/Intake?source=github_base44_demos&utm_source=github&utm_medium=profile&utm_campaign=base44-demos).
 
 ## Explore the engineering
 
@@ -69,4 +69,4 @@ These are **published demonstrations**, not evidence of a delivered customer dep
 - [Trust Center](https://legenyx.com/Trust)
 - [Security approach](https://legenyx.com/security)
 
-For new work, [contact LEGENYX](https://legenyx.com/Intake?source=github_profile) with the workflow, current tools, and desired outcome. Please keep credentials and confidential records out of public issues.
+For new work, [contact LEGENYX](https://legenyx.com/Intake?source=github_profile&utm_source=github&utm_medium=profile&utm_campaign=company-discovery) with the workflow, current tools, and desired outcome. Please keep credentials and confidential records out of public issues.
