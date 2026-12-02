@@ -39,6 +39,8 @@ For connected operations, use the [workflow automation pilot brief](docs/workflo
 
 [Replay-safe lead routing reference](examples/lead-routing/README.md) includes an original Python demo with 16 passing unit tests covering replay, tenant separation and human-review fallbacks. This is synthetic single-process reference code, **not** a deployed customer integration or production security validation.
 
+For a hands-on explanation of duplicate events, changed payloads and missing routing information, read [Handling repeated lead events in Python](docs/handling-repeated-lead-events-in-python.md).
+
 ## Agency engineering collaboration
 
 Marketing studios, product teams and automation agencies can use our [agency engineering collaboration brief](docs/agency-engineering-partnership-brief.md) to assess fit for scoped API integrations, custom software repairs and automation pilots. The brief separates public educational examples from client-delivery evidence and does not imply any formal platform partner status.
