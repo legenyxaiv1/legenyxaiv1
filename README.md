@@ -4,7 +4,7 @@
 
 LEGENYX LLC is a Maryland-based systems engineering and software company, founded in 2024. We build applications, agents, integrations, and the infrastructure that supports them, with remote delivery available internationally.
 
-[Explore LEGENYX](https://legenyx.com/?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Discuss a project](https://legenyx.com/Intake?source=github_profile&utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Company LinkedIn](https://www.linkedin.com/company/legenyx/)
+[Explore LEGENYX](https://legenyx.com/?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Discuss a project](https://legenyx.com/Intake?source=github_profile&utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Company LinkedIn](https://www.linkedin.com/company/legenyx/) · [Contra studio](https://contra.com/legenyx_llc) · [YouTube demonstrations](https://www.youtube.com/@Legenyx)
 
 ## What we build
 
