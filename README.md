@@ -61,8 +61,11 @@ The Base44 workspace for LEGENYX's **Phillip K** profile reports these LEGENYX-o
 | [API Contract Review](https://legenyx-api-contract-review-e0a25012.base44.app) | Browser-side comparison of example JSON payloads and report export |
 | [SaaS ROI Planner](https://legenyx-saa-s-roi-planner-d1f41251.base44.app) | Browser-side planning calculations for subscription businesses |
 | [EzSign Workflow Starter](https://ez-sign.base44.app) | An illustrative starting point for document and e-signature workflow requirements |
+| [Signal Switchboard](https://alluring-signal-shift-hub.base44.app/) | A 60-second browser arcade game with keyboard and touch controls, increasing pace, and a personal best saved locally |
 
-These are **published demonstrations**, not evidence of a delivered customer deployment, legal e-signature compliance, a commissioned audit or a platform certification. Their publishing state was checked from the owning Base44 account; independent signed-out browser access, interactive end-to-end tests, and uptime have **not** been established for this list. For a live demonstration or a scoped integration assessment, [start a LEGENYX enquiry](https://legenyx.com/Intake?source=github_base44_demos&utm_source=github&utm_medium=profile&utm_campaign=base44-demos).
+Signal Switchboard's public game was smoke-tested for signed-out access, keyboard and pointer scoring, restart, and the end of a full round.
+
+These are **published demonstrations**, not evidence of a delivered customer deployment, legal e-signature compliance, a commissioned audit or a platform certification. Their publishing state was checked from the owning Base44 account; independent signed-out browser access, interactive end-to-end tests, and uptime have **not** been established for the other demos. For a live demonstration or a scoped integration assessment, [start a LEGENYX enquiry](https://legenyx.com/Intake?source=github_base44_demos&utm_source=github&utm_medium=profile&utm_campaign=base44-demos).
 
 ## Explore the engineering
 
