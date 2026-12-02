@@ -49,6 +49,19 @@ For an example of evidence-bound reporting, see the [synthetic release-readiness
 
 [LEGENYX project index](https://legenyx.com/Projects) lists public project records and distinguishes work described as live, delivered, or in development. These are editorial project summaries, not independent verification of uptime, security controls, App Store acceptance, or a client testimonial. For current operating status or a reference, ask about a specific project during discovery.
 
+## Published LEGENYX Base44 demos
+
+The Base44 workspace for LEGENYX's **Phillip K** profile reports these LEGENYX-owned apps as published and configured for public access without login:
+
+| Demonstration | What it is |
+| --- | --- |
+| [Phillip K / LEGENYX portfolio](https://phillip-k-legenyx-portfolio-e15af921.base44.app) | Public-facing introduction to software engineering, workflow automation and project discovery |
+| [API Contract Review](https://legenyx-api-contract-review-e0a25012.base44.app) | Browser-side comparison of example JSON payloads and report export |
+| [SaaS ROI Planner](https://legenyx-saa-s-roi-planner-d1f41251.base44.app) | Browser-side planning calculations for subscription businesses |
+| [EzSign Workflow Starter](https://ez-sign.base44.app) | An illustrative starting point for document and e-signature workflow requirements |
+
+These are **published demonstrations**, not evidence of a delivered customer deployment, legal e-signature compliance, a commissioned audit or a platform certification. Their publishing state was checked from the owning Base44 account; independent signed-out browser access, interactive end-to-end tests, and uptime have **not** been established for this list. For a live demonstration or a scoped integration assessment, [start a LEGENYX enquiry](https://legenyx.com/Intake?source=github_base44_demos).
+
 ## Explore the engineering
 
 - [Capabilities](https://legenyx.com/Capabilities)
