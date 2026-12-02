@@ -41,6 +41,8 @@ We avoid copying client code, using production credentials in public channels or
 - **Can a client case study be published?** Only with verified contribution/outcome and specific permission to use names, logos, screenshots or quotes.
 - **Does LEGENYX guarantee a timeframe or fee from this brief?** No. Scope, price and timeline are set in writing after discovery.
 
+For an example of report format and risk-based release judgement, review the [synthetic release-readiness assessment](synthetic-release-readiness-sample.md). It is a public internal code sample, **not a previous customer audit or a claim of commercial release sign-off**.
+
 ## Start an agency fit discussion
 
 Use [LEGENYX's project intake](https://legenyx.com/Intake?source=github_agency_brief). Select the closest project type and share a **non-sensitive summary** of the business workflow, systems involved, urgency and desired acceptance outcome. Mention the agency relationship and the delivery model under consideration.

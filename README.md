@@ -43,6 +43,8 @@ For connected operations, use the [workflow automation pilot brief](docs/workflo
 
 Marketing studios, product teams and automation agencies can use our [agency engineering collaboration brief](docs/agency-engineering-partnership-brief.md) to assess fit for scoped API integrations, custom software repairs and automation pilots. The brief separates public educational examples from client-delivery evidence and does not imply any formal platform partner status.
 
+For an example of evidence-bound reporting, see the [synthetic release-readiness report](docs/synthetic-release-readiness-sample.md): 16 passing tests with an explicit **DO NOT SHIP** decision for production use and documented untested risks.
+
 ## Browse documented public work
 
 [LEGENYX project index](https://legenyx.com/Projects) lists public project records and distinguishes work described as live, delivered, or in development. These are editorial project summaries, not independent verification of uptime, security controls, App Store acceptance, or a client testimonial. For current operating status or a reference, ask about a specific project during discovery.
