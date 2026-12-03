@@ -41,6 +41,8 @@ For connected operations, use the [workflow automation pilot brief](docs/workflo
 
 For a hands-on explanation of duplicate events, changed payloads and missing routing information, read [Handling repeated lead events in Python](docs/handling-repeated-lead-events-in-python.md).
 
+Short overview: [Lead-event replay and contact identity](https://legenyx.com/guides/lead-event-replay.html).
+
 ## Agency engineering collaboration
 
 Marketing studios, product teams and automation agencies can use our [agency engineering collaboration brief](docs/agency-engineering-partnership-brief.md) to assess fit for scoped API integrations, custom software repairs and automation pilots. The brief separates public educational examples from client-delivery evidence and does not imply any formal platform partner status.
