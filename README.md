@@ -6,6 +6,16 @@ LEGENYX LLC is a Maryland-based systems engineering and software company. We bui
 
 [Explore LEGENYX](https://legenyx.com/?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Discuss a project](https://legenyx.com/Intake?source=github_profile&utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Company LinkedIn](https://www.linkedin.com/company/legenyx/) · [YouTube demonstrations](https://www.youtube.com/@Legenyx) · [Austin Kalaydjian's DEV profile](https://dev.to/legenyxaiv1)
 
+## Building on Base44?
+
+Explore the [Phillip K Base44 profile](https://app.base44.com/@phillipk) and [LEGENYX portfolio](https://phillip-k-legenyx-portfolio-e15af921.base44.app/) for examples of app development and workflow engineering.
+
+- **New application:** define the user journey, roles, integrations and a testable first release.
+- **Existing application:** isolate the failing workflow, review source and configuration, and agree on a bounded repair.
+- **Production preparation:** review authentication, data boundaries, integrations, deployment evidence and rollback requirements before release.
+
+[Discuss your Base44 project](https://legenyx.com/Intake?source=github_base44_profile&utm_source=github&utm_medium=profile&utm_campaign=base44-discovery) · [Prepare an app-rescue brief](docs/app-rescue-diagnostic.md)
+
 ## Start with one workflow
 
 If a handoff between your CRM, internal tools, or approval queue keeps breaking, start with a **$1,500 fixed-scope Workflow Integration Audit**. We map one existing workflow across up to three systems, identify the failures that matter, and deliver a rollout and test plan. Implementation is scoped separately.
