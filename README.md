@@ -2,9 +2,15 @@
 
 **AI agents, secure software, workflow automation, and production infrastructure.**
 
-LEGENYX LLC is a Maryland-based systems engineering and software company, founded in 2024. We build applications, agents, integrations, and the infrastructure that supports them, with remote delivery available internationally.
+LEGENYX LLC is a Maryland-based systems engineering and software company. We build applications, agents, integrations, and the infrastructure that supports them, with remote delivery available internationally.
 
-[Explore LEGENYX](https://legenyx.com/?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Discuss a project](https://legenyx.com/Intake?source=github_profile&utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Company LinkedIn](https://www.linkedin.com/company/legenyx/) · [Contra studio](https://contra.com/legenyx_llc) · [YouTube demonstrations](https://www.youtube.com/@Legenyx) · [Austin Kalaydjian's DEV profile](https://dev.to/legenyxaiv1)
+[Explore LEGENYX](https://legenyx.com/?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Discuss a project](https://legenyx.com/Intake?source=github_profile&utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Company LinkedIn](https://www.linkedin.com/company/legenyx/) · [YouTube demonstrations](https://www.youtube.com/@Legenyx) · [Austin Kalaydjian's DEV profile](https://dev.to/legenyxaiv1)
+
+## Start with one workflow
+
+If a handoff between your CRM, internal tools, or approval queue keeps breaking, start with a **$1,500 fixed-scope Workflow Integration Audit**. We map one existing workflow across up to three systems, identify the failures that matter, and deliver a rollout and test plan. Implementation is scoped separately.
+
+[Book a 30-minute discovery call](https://calendly.com/legenyx/legenyx-dev-30-min-meeting?utm_source=github&utm_medium=profile&utm_campaign=workflow_audit) · [See documented work](https://legenyx.com/Projects) · [Try the API Contract Review demo](https://legenyx-api-contract-review-e0a25012.base44.app/)
 
 ## What we build
 
@@ -19,7 +25,7 @@ LEGENYX LLC is a Maryland-based systems engineering and software company, founde
 
 LEGENYX calls its systems approach **Superior Intelligence (SI)**: models, agents, memory, tools, data, verification, and human control designed to operate together inside production software.
 
-## Start with a workflow
+## Plan before you build
 
 Describe the work people need to complete, the systems involved, and the decisions that require approval. That gives architecture and implementation a concrete starting point.
 
@@ -67,7 +73,7 @@ The Base44 workspace for LEGENYX's **Phillip K** profile reports these LEGENYX-o
 
 Signal Switchboard's public game was smoke-tested for signed-out access, keyboard and pointer scoring, restart, and the end of a full round.
 
-These are **published demonstrations**, not evidence of a delivered customer deployment, legal e-signature compliance, a commissioned audit or a platform certification. Their publishing state was checked from the owning Base44 account; independent signed-out browser access, interactive end-to-end tests, and uptime have **not** been established for the other demos. For a live demonstration or a scoped integration assessment, [start a LEGENYX enquiry](https://legenyx.com/Intake?source=github_base44_demos&utm_source=github&utm_medium=profile&utm_campaign=base44-demos).
+These are **published demonstrations**, not evidence of a delivered customer deployment, legal e-signature compliance, a commissioned audit or a platform certification. Their publishing state was checked from the owning Base44 account; the portfolio and API Contract Review pages were also reachable signed out. Availability is not a guarantee of uptime or full functional coverage for every demo. For a live demonstration or a scoped integration assessment, [start a LEGENYX enquiry](https://legenyx.com/Intake?source=github_base44_demos&utm_source=github&utm_medium=profile&utm_campaign=base44-demos).
 
 ## Explore the engineering
 
