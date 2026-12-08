@@ -16,6 +16,14 @@ Explore the [Phillip K Base44 profile](https://app.base44.com/@phillipk) and [LE
 
 [Discuss your Base44 project](https://legenyx.com/Intake?source=github_base44_profile&utm_source=github&utm_medium=profile&utm_campaign=base44-discovery) · [Prepare an app-rescue brief](docs/app-rescue-diagnostic.md)
 
+## AI/SI security and post-quantum readiness
+
+LEGENYX scopes **authorized AI and Superior Intelligence (SI) security testing**, application and API hardening, and post-quantum cryptography readiness planning. A defined review can map agent tool permissions and tenant boundaries, inventory cryptographic dependencies without collecting secret key material, assess long-lived data risks, and prepare a staged, verifiable migration plan.
+
+Readiness planning is **not** a certification, a completed cryptographic migration, or a guarantee of quantum resistance. Any implementation or penetration test requires agreed scope and authorization.
+
+[Explore the LEGENYX security approach](https://legenyx.com/security) · [Discuss a scoped security review](https://legenyx.com/Intake?source=github_security_profile&utm_source=github&utm_medium=profile&utm_campaign=security-readiness)
+
 ## Start with one workflow
 
 If a handoff between your CRM, internal tools, or approval queue keeps breaking, start with a **$1,500 fixed-scope Workflow Integration Audit**. We map one existing workflow across up to three systems, identify the failures that matter, and deliver a rollout and test plan. Implementation is scoped separately.
@@ -82,6 +90,7 @@ The Base44 workspace for LEGENYX's **Phillip K** profile reports these LEGENYX-o
 | [SaaS ROI Planner](https://legenyx-saa-s-roi-planner-d1f41251.base44.app) | Browser-side planning calculations for subscription businesses |
 | [EzSign Workflow Starter](https://ez-sign.base44.app) | An illustrative starting point for document and e-signature workflow requirements |
 | [Signal Switchboard](https://alluring-signal-shift-hub.base44.app/) | A 60-second browser arcade game with keyboard and touch controls, increasing pace, and a personal best saved locally |
+| [Workflow Rescue](https://flow-spiffy-fix-pro.base44.app/) | Fictional nine-decision simulation about secure sharing, approvals, and launch readiness; not a client case study |
 
 Signal Switchboard's public game was smoke-tested for signed-out access, keyboard and pointer scoring, restart, and the end of a full round.
 
