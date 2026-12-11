@@ -79,6 +79,7 @@ These are **published demonstrations**, not evidence of a delivered customer dep
 
 ## Explore the engineering
 
+- [Company facts and logo downloads](https://legenyx.com/company-facts.html)
 - [Capabilities](https://legenyx.com/Capabilities)
 - [SI architecture](https://legenyx.com/SIArchitecture)
 - [Trust Center](https://legenyx.com/Trust)
