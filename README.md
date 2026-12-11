@@ -59,7 +59,7 @@ For an example of evidence-bound reporting, see the [synthetic release-readiness
 
 [LEGENYX project index](https://legenyx.com/Projects) lists public project records and distinguishes work described as live, delivered, or in development. These are editorial project summaries, not independent verification of uptime, security controls, App Store acceptance, or a client testimonial. For current operating status or a reference, ask about a specific project during discovery.
 
-For an independent directory listing of services and contact options, see [LEGENYX on Sortlist](https://www.sortlist.com/agency/legenyx) or [LEGENYX LLC on Clutch](https://clutch.co/profile/legenyx).
+For directory listings of services and contact options, see [LEGENYX on Sortlist](https://www.sortlist.com/agency/legenyx), [LEGENYX LLC on Clutch](https://clutch.co/profile/legenyx), or [LEGENYX on TechBehemoths](https://techbehemoths.com/company/legenyx).
 
 ## Published LEGENYX Base44 demos
 
