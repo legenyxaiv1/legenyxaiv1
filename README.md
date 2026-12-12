@@ -8,9 +8,9 @@ LEGENYX LLC is a Maryland-based systems engineering and software company. We bui
 
 ## Start with one workflow
 
-If a handoff between your CRM, internal tools, or approval queue keeps breaking, start with a **$1,500 fixed-scope Workflow Integration Audit**. We map one existing workflow across up to three systems, identify the failures that matter, and deliver a rollout and test plan. Implementation is scoped separately.
+If a handoff between your CRM, internal tools, or approval queue keeps breaking, start with a free consultation. We’ll talk through the workflow, what’s getting in the way, and where it makes sense to start. Implementation is scoped separately.
 
-[Book a 30-minute discovery call](https://calendly.com/legenyx/legenyx-dev-30-min-meeting?utm_source=github&utm_medium=profile&utm_campaign=workflow_audit) · [See documented work](https://legenyx.com/Projects) · [Try the API Contract Review demo](https://legenyx-api-contract-review-e0a25012.base44.app/)
+[Book a free consultation](https://calendly.com/legenyx/legenyx-dev-30-min-meeting?utm_source=github&utm_medium=profile&utm_campaign=workflow_audit) · [See documented work](https://legenyx.com/Projects) · [Try the API Contract Review demo](https://legenyx-api-contract-review-e0a25012.base44.app/)
 
 ## What we build
 
