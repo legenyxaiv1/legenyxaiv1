@@ -6,6 +6,24 @@ LEGENYX LLC is a Maryland-based systems engineering and software company. We bui
 
 [Explore LEGENYX](https://legenyx.com/?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Discuss a project](https://legenyx.com/Intake?source=github_profile&utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Company LinkedIn](https://www.linkedin.com/company/legenyx/) · [YouTube demonstrations](https://www.youtube.com/@Legenyx) · [Austin Kalaydjian's DEV profile](https://dev.to/legenyxaiv1) · [LEGENYX Engineering on Hashnode](https://legenyx.hashnode.dev/)
 
+## Building on Base44?
+
+Explore the [Phillip K Base44 profile](https://app.base44.com/@phillipk) and [LEGENYX portfolio](https://phillip-k-legenyx-portfolio-e15af921.base44.app/) for examples of app development and workflow engineering.
+
+- **New application:** define the user journey, roles, integrations and a testable first release.
+- **Existing application:** isolate the failing workflow, review source and configuration, and agree on a bounded repair.
+- **Production preparation:** review authentication, data boundaries, integrations, deployment evidence and rollback requirements before release.
+
+[Discuss your Base44 project](https://legenyx.com/Intake?source=github_base44_profile&utm_source=github&utm_medium=profile&utm_campaign=base44-discovery) · [Prepare an app-rescue brief](docs/app-rescue-diagnostic.md)
+
+## AI/SI security and post-quantum readiness
+
+LEGENYX scopes **authorized AI and Superior Intelligence (SI) security testing**, application and API hardening, and post-quantum cryptography readiness planning. A defined review can map agent tool permissions and tenant boundaries, inventory cryptographic dependencies without collecting secret key material, assess long-lived data risks, and prepare a staged, verifiable migration plan.
+
+Readiness planning is **not** a certification, a completed cryptographic migration, or a guarantee of quantum resistance. Any implementation or penetration test requires agreed scope and authorization.
+
+[Explore the LEGENYX security approach](https://legenyx.com/security) · [Discuss a scoped security review](https://legenyx.com/Intake?source=github_security_profile&utm_source=github&utm_medium=profile&utm_campaign=security-readiness)
+
 ## Start with one workflow
 
 If a handoff between your CRM, internal tools, or approval queue keeps breaking, start with a free consultation. We’ll talk through the workflow, what’s getting in the way, and where it makes sense to start. Implementation is scoped separately.
@@ -59,7 +77,7 @@ For an example of evidence-bound reporting, see the [synthetic release-readiness
 
 [LEGENYX project index](https://legenyx.com/Projects) lists public project records and distinguishes work described as live, delivered, or in development. These are editorial project summaries, not independent verification of uptime, security controls, App Store acceptance, or a client testimonial. For current operating status or a reference, ask about a specific project during discovery.
 
-For directory listings of services and contact options, see [LEGENYX on Sortlist](https://www.sortlist.com/agency/legenyx), [LEGENYX LLC on Clutch](https://clutch.co/profile/legenyx), or [LEGENYX on TechBehemoths](https://techbehemoths.com/company/legenyx).
+For directory listings of services and contact options, see [LEGENYX on Sortlist](https://www.sortlist.com/agency/legenyx), [LEGENYX LLC on Clutch](https://clutch.co/profile/legenyx), [LEGENYX on TechBehemoths](https://techbehemoths.com/company/legenyx), or [LEGENYX LLC on The Manifest](https://themanifest.com/company/legenyx).
 
 ## Published LEGENYX Base44 demos
 
@@ -72,6 +90,7 @@ The Base44 workspace for LEGENYX's **Phillip K** profile reports these LEGENYX-o
 | [SaaS ROI Planner](https://legenyx-saa-s-roi-planner-d1f41251.base44.app) | Browser-side planning calculations for subscription businesses |
 | [EzSign Workflow Starter](https://ez-sign.base44.app) | An illustrative starting point for document and e-signature workflow requirements |
 | [Signal Switchboard](https://alluring-signal-shift-hub.base44.app/) | A 60-second browser arcade game with keyboard and touch controls, increasing pace, and a personal best saved locally |
+| [Workflow Rescue](https://flow-spiffy-fix-pro.base44.app/) | Fictional nine-decision simulation about secure sharing, approvals, and launch readiness; not a client case study |
 
 Signal Switchboard's public game was smoke-tested for signed-out access, keyboard and pointer scoring, restart, and the end of a full round.
 
