@@ -12,6 +12,14 @@ Run from the example directory:
 - `python -m unittest discover -s tests -v`
 - `python demo.py`
 
+Expected final summary from `python demo.py`:
+
+```json
+{"contacts": 2, "events": 3, "human_reviews": 1, "pending_actions": 2}
+```
+
+The four synthetic inputs include one identical replay, so they produce three distinct tenant/event keys.
+
 The published test suite contains **16 local unit tests** for accepted events, idempotent replay, event ID collisions, same-contact reuse, cross-tenant isolation, invalid input, consent review, unmapped routing and state reset on a fresh router instance. They were run locally before publication; this is not a CI or production test claim.
 
 ## Important limitations before real implementation

@@ -4,7 +4,7 @@
 
 LEGENYX LLC is a Maryland-based systems engineering and software company. We build applications, agents, integrations, and the infrastructure that supports them, with remote delivery available internationally.
 
-[Explore LEGENYX](https://legenyx.com/?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Discuss a project](https://legenyx.com/Intake?source=github_profile&utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Company LinkedIn](https://www.linkedin.com/company/legenyx/) · [YouTube demonstrations](https://www.youtube.com/@Legenyx) · [Austin Kalaydjian's DEV profile](https://dev.to/legenyxaiv1)
+[Explore LEGENYX](https://legenyx.com/?utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Discuss a project](https://legenyx.com/Intake?source=github_profile&utm_source=github&utm_medium=profile&utm_campaign=company-discovery) · [Company LinkedIn](https://www.linkedin.com/company/legenyx/) · [YouTube demonstrations](https://www.youtube.com/@Legenyx) · [Austin Kalaydjian's DEV profile](https://dev.to/legenyxaiv1) · [LEGENYX Engineering on Hashnode](https://legenyx.hashnode.dev/)
 
 ## Building on Base44?
 
@@ -26,9 +26,9 @@ Readiness planning is **not** a certification, a completed cryptographic migrati
 
 ## Start with one workflow
 
-If a handoff between your CRM, internal tools, or approval queue keeps breaking, start with a **$1,500 fixed-scope Workflow Integration Audit**. We map one existing workflow across up to three systems, identify the failures that matter, and deliver a rollout and test plan. Implementation is scoped separately.
+If a handoff between your CRM, internal tools, or approval queue keeps breaking, start with a free consultation. We’ll talk through the workflow, what’s getting in the way, and where it makes sense to start. Implementation is scoped separately.
 
-[Book a 30-minute discovery call](https://calendly.com/legenyx/legenyx-dev-30-min-meeting?utm_source=github&utm_medium=profile&utm_campaign=workflow_audit) · [See documented work](https://legenyx.com/Projects) · [Try the API Contract Review demo](https://legenyx-api-contract-review-e0a25012.base44.app/)
+[Book a free consultation](https://calendly.com/legenyx/legenyx-dev-30-min-meeting?utm_source=github&utm_medium=profile&utm_campaign=workflow_audit) · [See documented work](https://legenyx.com/Projects) · [Try the API Contract Review demo](https://legenyx-api-contract-review-e0a25012.base44.app/)
 
 ## What we build
 
@@ -77,7 +77,7 @@ For an example of evidence-bound reporting, see the [synthetic release-readiness
 
 [LEGENYX project index](https://legenyx.com/Projects) lists public project records and distinguishes work described as live, delivered, or in development. These are editorial project summaries, not independent verification of uptime, security controls, App Store acceptance, or a client testimonial. For current operating status or a reference, ask about a specific project during discovery.
 
-For an independent directory listing of services and contact options, see [LEGENYX on Sortlist](https://www.sortlist.com/agency/legenyx) or [LEGENYX LLC on Clutch](https://clutch.co/profile/legenyx).
+For directory listings of services and contact options, see [LEGENYX on Sortlist](https://www.sortlist.com/agency/legenyx), [LEGENYX LLC on Clutch](https://clutch.co/profile/legenyx), or [LEGENYX on TechBehemoths](https://techbehemoths.com/company/legenyx).
 
 ## Published LEGENYX Base44 demos
 
@@ -98,6 +98,7 @@ These are **published demonstrations**, not evidence of a delivered customer dep
 
 ## Explore the engineering
 
+- [Company facts and logo downloads](https://legenyx.com/company-facts.html)
 - [Capabilities](https://legenyx.com/Capabilities)
 - [SI architecture](https://legenyx.com/SIArchitecture)
 - [Trust Center](https://legenyx.com/Trust)
